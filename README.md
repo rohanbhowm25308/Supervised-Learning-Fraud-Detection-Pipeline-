@@ -1,9 +1,9 @@
 # Supervised-Learning-Fraud-Detection-Pipeline-
 AI-powered Fraud Detection Pipeline built using Machine Learning techniques. Implements SMOTE for handling class imbalance, Logistic Regression and Random Forest for classification, and evaluates performance using Precision, Recall, and ROC-AUC to accurately identify fraudulent credit card transactions.
 
-# 💳 Fraud Detection Pipeline using Machine Learning
+#  Fraud Detection Pipeline using Machine Learning
 
-## 📌 Project Overview
+##  Project Overview
 
 Fraudulent financial transactions pose a significant challenge to businesses and financial institutions. This project develops a Machine Learning-based Fraud Detection Pipeline capable of identifying fraudulent credit card transactions from highly imbalanced data.
 
@@ -11,7 +11,7 @@ The project leverages advanced data preprocessing techniques, including SMOTE (S
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 * Detect fraudulent credit card transactions.
 * Handle highly imbalanced datasets using SMOTE.
@@ -21,7 +21,7 @@ The project leverages advanced data preprocessing techniques, including SMOTE (S
 
 ---
 
-## 📊 Dataset Information
+##  Dataset Information
 
 * Dataset: Credit Card Fraud Detection Dataset
 * Total Records: 284,807
@@ -35,7 +35,7 @@ The dataset is highly imbalanced, making fraud detection a challenging classific
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 * Python
 * Pandas
@@ -46,7 +46,7 @@ The dataset is highly imbalanced, making fraud detection a challenging classific
 
 ---
 
-## ⚙️ Project Workflow
+##  Project Workflow
 
 ### 1. Data Loading
 
@@ -81,7 +81,7 @@ Models are evaluated using:
 
 ---
 
-## 📈 Model Performance
+##  Model Performance
 
 | Model               | Precision | Recall | ROC-AUC |
 | ------------------- | --------- | ------ | ------- |
@@ -90,7 +90,7 @@ Models are evaluated using:
 
 ---
 
-## 🔍 Key Findings
+##  Key Findings
 
 ### Logistic Regression
 
@@ -106,7 +106,7 @@ Models are evaluated using:
 
 ---
 
-## ✅ Conclusion
+##  Conclusion
 
 The Fraud Detection Pipeline successfully identified fraudulent transactions using supervised machine learning techniques.
 
@@ -116,7 +116,7 @@ The project demonstrates the importance of handling imbalanced datasets using SM
 
 ---
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 * Hyperparameter Tuning
 * XGBoost Implementation
@@ -126,6 +126,9 @@ The project demonstrates the importance of handling imbalanced datasets using SM
 
 ---
 
-## 👨‍💻 Author
+##  Author
+
+Rohan Bhowmik
+Data Science | AI/ML | Web Devloper
 
 Developed as part of a Data Science Industrial Training Project focused on Machine Learning, Classification Algorithms, and Fraud Analytics.
